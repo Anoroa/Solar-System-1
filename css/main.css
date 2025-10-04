@@ -1,0 +1,385 @@
+body {
+    margin: 0;
+}
+
+@keyframes orbit {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+#solar_system {
+    width: 100vw;
+    height: 150vh;
+    background: url(../images/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+#sun {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #ffe100;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-box-shadow: 0px 0px 50px -5px rgba(255, 219, 0, 0.78);
+    box-shadow: 0px 0px 50px -5px rgba(255, 219, 0, 0.78);
+}
+
+/* ------Mercury Start------- */
+#mercuryOrbit {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #ffffff8f;
+    animation: orbit 1s infinite linear;
+}
+
+.mercury {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(84, 82, 82);
+    position: absolute;
+    top: -23px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ------Mercury end------- */
+
+/* ------Venus Start------- */
+#venusOrbit {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #ffffff8f;
+    animation: orbit 2s infinite linear;
+}
+
+.venus {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: url(../images/venus.jpg);
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    top: -23px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ------Venus end------- */
+
+/* ------Earth start------- */
+#earthOrbit {
+    width: 575px;
+    height: 575px;
+    border-radius: 50%;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #ffffff8f;
+    animation: orbit 3s infinite linear;
+}
+
+.earth {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: url(../images/earth.jpg);
+    background-position: center;
+    position: absolute;
+    top: -23px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: -1px 1px 143px 10px rgba(255, 255, 255, 0.65);
+    -webkit-box-shadow: -1px 1px 143px 10px rgba(255, 255, 255, 0.65);
+    -moz-box-shadow: -1px 1px 143px 10px rgba(255, 255, 255, 0.65);
+}
+
+/* ------Earth end------- */
+
+/* ------Mars start------- */
+#marsOrbit {
+    width: 720px;
+    height: 720px;
+    border-radius: 50%;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #ffffff8f;
+    animation: orbit 3.5s infinite linear;
+}
+
+.mars {
+    width: 47px;
+    height: 47px;
+    border-radius: 50%;
+    background: #aa5010;
+    background-position: center;
+    position: absolute;
+    top: -23px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ------Mars end------- */
+
+/* ------Jupiter start------- */
+#jupiterOrbit {
+    width: 880px;
+    height: 880px;
+    border-radius: 50%;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #ffffff8f;
+    animation: orbit 4s infinite linear;
+}
+
+.jupiter {
+    width: 79px;
+    height: 79px;
+    border-radius: 50%;
+    background: url(../images/jupiter.jpg);
+    background-position: center;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ------Jupiter end------- */
+
+/* ------Saturn start------- */
+#saturnOrbit {
+    width: 1100px;
+    height: 1100px;
+    border-radius: 50%;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #ffffff8f;
+    animation: orbit 4.5s infinite linear;
+}
+
+.saturn {
+    width: 73px;
+    height: 73px;
+    border-radius: 50%;
+    background: url(../images/saturn.webp);
+    background-position: center;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.saturnRing {
+    height: 26px;
+    width: 79px;
+    border-radius: 50%;
+    background: transparent;
+    border: 11px solid #e4a547;
+    position: absolute;
+    top: -16px;
+    left: 499px;
+    border-top: transparent;
+    transform: rotate(13deg);
+}
+
+/* ------Saturn end------- */
+
+/* ------Uranus start------- */
+#uranusOrbit {
+    width: 1300px;
+    height: 1300px;
+    border-radius: 50%;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #ffffff8f;
+    animation: orbit 4s infinite linear;
+}
+
+.uranus {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: url(../images/uranus.png);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ------Uranus end------- */
+
+/* ------Neptune start------- */
+#neptuneOrbit {
+    width: 1500px;
+    height: 1500px;
+    border-radius: 50%;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #ffffff8f;
+    animation: orbit 4.755s infinite linear;
+}
+
+.neptune {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: url(../images/neptune.png);
+    background-position: center;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ------Neptune end------- */
+
+
+
+/* ------Shooting star start------- */
+.star {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -webkit-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -moz-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    animation: star 5s 1 linear ;
+}
+.t2{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -webkit-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -moz-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    animation: star 2.4s 1 linear ;
+}
+
+.t3{
+     width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -webkit-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -moz-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    animation: star 3.7s 1 linear ;
+}
+
+.t4{
+     width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -webkit-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -moz-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    animation: star 4s 1 linear ;
+}
+
+.t5{
+     width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    position: absolute;
+    top: 60%;
+    left: 30%;
+    box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -webkit-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -moz-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    animation: star 2s 1 linear ;
+}
+.t6{
+     width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    position: absolute;
+    top: 40%;
+    left: 30%;
+    box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -webkit-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    -moz-box-shadow: 1px 1px 83px 10px rgba(255, 255, 255, 1);
+    animation: star 1s 1 linear ;
+}
+
+@keyframes star{
+    frpm{
+        transform: rotate(32deg);
+        width: 30px;
+        height: 30px;
+        opacity: 0.7;
+        top: 20%;
+        left: 30%;
+    }
+    to{
+        transform: rotate(32deg);
+        width: 140px;
+        height: 15px;
+        opacity: 0.2;
+        top: 45%;
+        left: 60%;
+    }
+}
+
+/* ------Shooting star end------- */
